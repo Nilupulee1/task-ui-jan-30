@@ -22,6 +22,11 @@ const router = new VueRouter({
       path: '*',
       redirect: 'summary',
     },
+    {
+      path: "/pond-status",
+      name: "PondStatus",
+      component: () => import("@/views/PondStatus.vue"),
+    }
   ],
 })
 
